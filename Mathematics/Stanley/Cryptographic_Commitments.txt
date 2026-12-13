@@ -1,0 +1,30 @@
+Cryptographic commitments
+Shuyang Xu | 13 December 2026
+
+Each SHA-256 digest commits to the exact bytes of a private ZIP archive.
+Times below are UTC as signed by the DigiCert RFC 3161 timestamp authority.
+See Verification_Guide.txt for signature checks and later archive verification.
+
+Archive_A
+SHA-256  61c36b76cf30dfce0cd3196fe0bf8a7a36c41ec216632205d2cf3381dcd61110
+Timestamp  2026-12-13T03:17:38Z
+Signed response  Archive_A.tsr
+OpenTimestamps receipt  Archive_A.ots
+
+Archive_B
+SHA-256  ea369bb5e4120805f6e97bad1d9922ae33840619ef98b6281921e8208c29e408
+Timestamp  2026-12-13T03:17:39Z
+Signed response  Archive_B.tsr
+OpenTimestamps receipt  Archive_B.ots
+
+Archive_C
+SHA-256  9def3ea4d1c27374df62bcd635eafa765e131f92c0a88e796818ca78163fd1e7
+Timestamp  2026-12-13T03:19:01Z
+Signed response  Archive_C.tsr
+OpenTimestamps receipt  Archive_C.ots
+
+Archive_D
+SHA-256  b36d01727403ed582f5a1f8f254fc418a000f84e5a290e60878bce003891da8b
+Timestamp  2026-12-13T03:27:18Z
+Signed response  Archive_D.tsr
+OpenTimestamps receipt  Archive_D.ots

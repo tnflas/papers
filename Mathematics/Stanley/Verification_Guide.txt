@@ -1,0 +1,61 @@
+Verifying the archive commitments
+
+1. Verify the signed RFC 3161 timestamps
+
+Each .tsr is a signed DigiCert response. The included public trust anchor
+is the self-signed DigiCert Trusted Root G4. Confirm the fingerprint
+against DigiCert's published list of root certificates.
+
+  openssl x509 -in DigiCert_Trusted_Root_G4.pem -noout -fingerprint -sha256
+
+  55:2F:7B:DC:F1:A7:AF:9E:6C:E6:72:01:7F:4F:12:AB:
+  F7:72:40:C7:8E:76:1A:C2:03:D1:D9:D2:0A:C8:99:88
+
+  https://knowledge.digicert.com/general-information/digicert-trusted-root-authority-certificates
+
+From this directory, replace HEX_DIGEST with the SHA-256 value for
+Archive_A listed in Cryptographic_Commitments.txt.
+
+  openssl ts -verify -digest HEX_DIGEST -in Archive_A.tsr -CAfile DigiCert_Trusted_Root_G4.pem
+  openssl ts -reply -in Archive_A.tsr -text
+
+The first command should report "Verification: OK". Compare the signed
+"Time stamp" in the second command with the UTC time in the commitments
+file. Use the corresponding filenames and digests for Archives B, C,
+and D. These checks can be performed before any archive is disclosed.
+
+For a historical certificate-chain check, add -attime UNIX_SECONDS to
+the verification command. Use the signed UTC time from the response,
+converted to Unix seconds.
+
+2. Compare a later-disclosed archive
+
+Compute the SHA-256 of the exact original ZIP bytes. Replace
+DISCLOSED_ARCHIVE.zip with the name of the disclosed file and use
+the receipt for the matching archive identifier. Archive_A is used
+in the commands below.
+
+  shasum -a 256 DISCLOSED_ARCHIVE.zip
+  openssl ts -verify -data DISCLOSED_ARCHIVE.zip -in Archive_A.tsr -CAfile DigiCert_Trusted_Root_G4.pem
+
+Compare the digest with the published value. Verify the ZIP before
+extracting it. Repacking its contents changes the committed bytes.
+
+3. Check the supplementary OpenTimestamps receipts
+
+The .ots files had pending Bitcoin attestations at packaging time.
+When the calendars have a Bitcoin attestation, use the OpenTimestamps
+client and a Bitcoin node to check it. Run upgrade on a working copy.
+
+  ots upgrade Archive_A.ots
+  ots verify -d HEX_DIGEST Archive_A.ots
+  ots verify -f DISCLOSED_ARCHIVE.zip Archive_A.ots
+
+The final command applies after disclosure of the archive. The signed
+RFC 3161 responses can be verified independently of the .ots files.
+
+  https://github.com/opentimestamps/opentimestamps-client
+
+The timestamps record archive existence by the attested time. Earlier
+research milestones are described in the archived records. Authorship,
+mathematical correctness and scholarly priority require separate evidence.
