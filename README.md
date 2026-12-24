@@ -24,7 +24,14 @@ PDFs marked “Local revision” include changes made after the linked Zenodo de
 | A half-weight bound for the zero-momentum mass in the disordered Ising model | [Local revision](Mathematics/Ising/11-Layer-Spectral-Weight.pdf) | [Record](https://doi.org/10.5281/zenodo.25594436) |
 | A correlation-scale lower bound for the Kertész line in the three-dimensional Ising model | [Local revision](Mathematics/Ising/12-Kertesz-Line.pdf) | [Record](https://doi.org/10.5281/zenodo.25594647) |
 | Two-sided near-critical mixing bounds for Glauber dynamics in the three-dimensional Ising model | [PDF](Mathematics/Ising/13-Glauber-Mixing.pdf) | [Record](https://doi.org/10.5281/zenodo.25594915) |
-
+| One slow mode and worst-case mixing in ordered three-dimensional Ising cubes | [PDF](Mathematics/Ising/18-Ising-Worst-Case-Mixing.pdf) | [Record](https://doi.org/10.5281/zenodo.25600689) |
+| Ordered thermal perturbations and the surface-tension amplitude in three dimensions | [PDF](Mathematics/Ising/19-Ordered-Thermal-Perturbations.pdf) | [Record](https://doi.org/10.5281/zenodo.25599418) |
+| Pure-phase response and periodic Lee–Yang zeros in the three-dimensional Ising model | [PDF](Mathematics/Ising/16-Ordered-Ising-Fields-and-Zeros.pdf) | [Record](https://doi.org/10.5281/zenodo.25600522) |
+| Simplicity of the lightest particle in the three-dimensional Ising scaling limit | [PDF](Mathematics/Ising/21-Lightest-Particle.pdf) | [Record](https://doi.org/10.5281/zenodo.25599625) |
+| Surface tension and tunneling on rectangular Ising cylinders near criticality | [PDF](Mathematics/Ising/17-Rectangular-Ising-Tunneling.pdf) | [Record](https://doi.org/10.5281/zenodo.25598083) |
+| The exponential correlation-length amplitude in the ordered three-dimensional Ising model | [PDF](Mathematics/Ising/20-Exponential-Correlation-Length.pdf) | [Record](https://doi.org/10.5281/zenodo.25599467) |
+| The first two odd levels of a critical Ising film | [PDF](Mathematics/Ising/14-Odd-Levels-Ising-Film.pdf) | [Record](https://doi.org/10.5281/zenodo.25596123) |
+| The ordered-phase correlation length at the thermal scale in the three-dimensional Ising model | [PDF](Mathematics/Ising/15-Ordered-Ising-Correlation-Length.pdf) | [Record](https://doi.org/10.5281/zenodo.25598035) |
 ### Random Isotope and related papers
 
 [Early proof of rank–coverage equality for the additive 3-net](Mathematics/Random-Isotope/Cayley-Hitting-Time.md) · September 26, 2026
