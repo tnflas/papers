@@ -9,7 +9,6 @@ PDFs marked “Local revision” include changes made after the linked Zenodo de
 ### Ising model
 
 | Title | PDF | Zenodo |
-| --- | --- | --- |
 | Single-Correlator Bounds on the Lowest Even Scalar with Applications to the Three-Dimensional Ising Model | [PDF](Mathematics/Ising/00-Single-Correlator.pdf) | [Record](https://doi.org/10.5281/zenodo.25558825) |
 | Robust Cut Rank and Euclidean Tensor-Network Cost for Finite Lattice Gibbs Measures | [PDF](Mathematics/Ising/01-Lattice-Networks.pdf) | [Record](https://doi.org/10.5281/zenodo.25585833) |
 | Random Bonds in Ising Ferromagnets | [PDF](Mathematics/Ising/02-Random-Bonds.pdf) | [Record](https://doi.org/10.5281/zenodo.25585911) |
@@ -32,7 +31,9 @@ PDFs marked “Local revision” include changes made after the linked Zenodo de
 | Ordered thermal perturbations and the surface-tension amplitude in three dimensions | [PDF](Mathematics/Ising/19-Ordered-Thermal-Perturbations.pdf) | [Record](https://doi.org/10.5281/zenodo.25599418) |
 | The exponential correlation-length amplitude in the ordered three-dimensional Ising model | [PDF](Mathematics/Ising/20-Exponential-Correlation-Length.pdf) | [Record](https://doi.org/10.5281/zenodo.25599467) |
 | Simplicity of the lightest particle in the three-dimensional Ising scaling limit | [PDF](Mathematics/Ising/21-Lightest-Particle.pdf) | [Record](https://doi.org/10.5281/zenodo.25599625) |
-
+| Signed Ising double covers and thickness differences of the critical film pressure | [PDF](Mathematics/Ising/22-Signed-Ising-double-covers-and-thickness-differences-of-the-critical-film-pressure.pdf) | [Record](https://doi.org/10.5281/zenodo.25602306) |
+| Critical jump rates in the pure birth representation of three-dimensional Ising magnetization | [PDF](Mathematics/Ising/23-Critical-jump-rates-in-the-pure-birth-representation-of-three-dimensional-Ising-magnetization.pdf) | [Record](https://doi.org/10.5281/zenodo.25602342) |
+| Quenched magnetization beyond the sparse long-edge window in the critical three-dimensional Ising model | [PDF](Mathematics/Ising/24-Quenched-magnetization-beyond-the-sparse-long-edge-window-in-the-critical-three-dimensional-Ising-model.pdf) | [Record](https://doi.org/10.5281/zenodo.25602386) |
 ### Random Isotope and related papers
 
 [Early proof of rank–coverage equality for the additive 3-net](Mathematics/Random-Isotope/Cayley-Hitting-Time.md) · September 26, 2026
