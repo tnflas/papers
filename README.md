@@ -9,6 +9,7 @@ PDFs marked “Local revision” include changes made after the linked Zenodo de
 ### Ising model
 
 | Title | PDF | Zenodo |
+| --- | --- | --- |
 | Single-Correlator Bounds on the Lowest Even Scalar with Applications to the Three-Dimensional Ising Model | [PDF](Mathematics/Ising/00-Single-Correlator.pdf) | [Record](https://doi.org/10.5281/zenodo.25558825) |
 | Robust Cut Rank and Euclidean Tensor-Network Cost for Finite Lattice Gibbs Measures | [PDF](Mathematics/Ising/01-Lattice-Networks.pdf) | [Record](https://doi.org/10.5281/zenodo.25585833) |
 | Random Bonds in Ising Ferromagnets | [PDF](Mathematics/Ising/02-Random-Bonds.pdf) | [Record](https://doi.org/10.5281/zenodo.25585911) |
@@ -25,15 +26,22 @@ PDFs marked “Local revision” include changes made after the linked Zenodo de
 | Two-sided near-critical mixing bounds for Glauber dynamics in the three-dimensional Ising model | [PDF](Mathematics/Ising/13-Glauber-Mixing.pdf) | [Record](https://doi.org/10.5281/zenodo.25594915) |
 | The first two odd levels of a critical Ising film | [PDF](Mathematics/Ising/14-Odd-Levels-Ising-Film.pdf) | [Record](https://doi.org/10.5281/zenodo.25596123) |
 | The ordered-phase correlation length at the thermal scale in the three-dimensional Ising model | [PDF](Mathematics/Ising/15-Ordered-Ising-Correlation-Length.pdf) | [Record](https://doi.org/10.5281/zenodo.25598035) |
-| Pure-phase response and periodic Lee–Yang zeros in the three-dimensional Ising model | [PDF](Mathematics/Ising/16-Ordered-Ising-Fields-and-Zeros.pdf) | [Record](https://doi.org/10.5281/zenodo.25600522) |
+| Pure-phase response and periodic Lee–Yang zeros in the three-dimensional Ising model | [PDF](Mathematics/Ising/16-Ordered-Ising-Fields-and-Zeros.pdf) | [Record](https://doi.org/10.5281/zenodo.25604754) |
 | Surface tension and tunneling on rectangular Ising cylinders near criticality | [PDF](Mathematics/Ising/17-Rectangular-Ising-Tunneling.pdf) | [Record](https://doi.org/10.5281/zenodo.25598083) |
-| One slow mode and worst-case mixing in ordered three-dimensional Ising cubes | [PDF](Mathematics/Ising/18-Ising-Worst-Case-Mixing.pdf) | [Record](https://doi.org/10.5281/zenodo.25600689) |
+| One slow mode and worst-case mixing in ordered three-dimensional Ising cubes | [PDF](Mathematics/Ising/18-Ising-Worst-Case-Mixing.pdf) | [Record](https://doi.org/10.5281/zenodo.25604758) |
 | Ordered thermal perturbations and the surface-tension amplitude in three dimensions | [PDF](Mathematics/Ising/19-Ordered-Thermal-Perturbations.pdf) | [Record](https://doi.org/10.5281/zenodo.25599418) |
 | The exponential correlation-length amplitude in the ordered three-dimensional Ising model | [PDF](Mathematics/Ising/20-Exponential-Correlation-Length.pdf) | [Record](https://doi.org/10.5281/zenodo.25599467) |
 | Simplicity of the lightest particle in the three-dimensional Ising scaling limit | [PDF](Mathematics/Ising/21-Lightest-Particle.pdf) | [Record](https://doi.org/10.5281/zenodo.25599625) |
 | Signed Ising double covers and thickness differences of the critical film pressure | [PDF](Mathematics/Ising/22-Signed-Ising-double-covers-and-thickness-differences-of-the-critical-film-pressure.pdf) | [Record](https://doi.org/10.5281/zenodo.25602306) |
 | Critical jump rates in the pure birth representation of three-dimensional Ising magnetization | [PDF](Mathematics/Ising/23-Critical-jump-rates-in-the-pure-birth-representation-of-three-dimensional-Ising-magnetization.pdf) | [Record](https://doi.org/10.5281/zenodo.25602342) |
 | Quenched magnetization beyond the sparse long-edge window in the critical three-dimensional Ising model | [PDF](Mathematics/Ising/24-Quenched-magnetization-beyond-the-sparse-long-edge-window-in-the-critical-three-dimensional-Ising-model.pdf) | [Record](https://doi.org/10.5281/zenodo.25602386) |
+| The First Scattering Threshold in the Three-Dimensional Ising Scaling Limit | [PDF](Mathematics/Ising/25-First-Scattering-Threshold.pdf) | [Record](https://doi.org/10.5281/zenodo.25607411) |
+| The Lightest Particle in a Magnetic Field Below the Critical Temperature of the Three-Dimensional Ising Model | [PDF](Mathematics/Ising/26-Lightest-Particle-in-Magnetic-Field.pdf) | [Record](https://doi.org/10.5281/zenodo.25607430) |
+| Isolated Particles and Simplicity of the Lowest Mass in the Ordered Ising Scaling Limit | [PDF](Mathematics/Ising/27-Isolated-Particles-in-Ordered-Ising.pdf) | [Record](https://doi.org/10.5281/zenodo.25607995) |
+| An Adjacent-Pair Band in the Low-Temperature Cubic Ising Model | [PDF](Mathematics/Ising/28-Adjacent-Pair-in-Low-Temperature-Ising.pdf) | [Record](https://doi.org/10.5281/zenodo.25607999) |
+| Absence of an Even Mass Atom at the Two-Particle Threshold in the Three-Dimensional Ising Scaling Limit | [PDF](Mathematics/Ising/29-Even-Mass-Atom-Two-Particle-Threshold.pdf) | [Record](https://doi.org/10.5281/zenodo.25608224) |
+| Planar Tests for Near-Critical Ising Interfaces and the Cost of Phase Switching | [PDF](Mathematics/Ising/30-Planar-Tests-Near-Critical-Interfaces.pdf) | [Record](https://doi.org/10.5281/zenodo.25604760) |
+
 ### Random Isotope and related papers
 
 [Early proof of rank–coverage equality for the additive 3-net](Mathematics/Random-Isotope/Cayley-Hitting-Time.md) · September 26, 2026
