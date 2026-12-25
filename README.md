@@ -41,7 +41,8 @@ PDFs marked “Local revision” include changes made after the linked Zenodo de
 | An Adjacent-Pair Band in the Low-Temperature Cubic Ising Model | [PDF](Mathematics/Ising/28-Adjacent-Pair-in-Low-Temperature-Ising.pdf) | [Record](https://doi.org/10.5281/zenodo.25607999) |
 | Absence of an Even Mass Atom at the Two-Particle Threshold in the Three-Dimensional Ising Scaling Limit | [PDF](Mathematics/Ising/29-Even-Mass-Atom-Two-Particle-Threshold.pdf) | [Record](https://doi.org/10.5281/zenodo.25608224) |
 | Planar Tests for Near-Critical Ising Interfaces and the Cost of Phase Switching | [PDF](Mathematics/Ising/30-Planar-Tests-Near-Critical-Interfaces.pdf) | [Record](https://doi.org/10.5281/zenodo.25604760) |
-
+| Local observations and the low-energy spectrum of the ordered three-dimensional Ising model | [PDF](Mathematics/Ising/31-Local-Observations-Low-Energy-Spectrum.pdf) | [Record](https://doi.org/10.5281/zenodo.25618769) |
+| Ornstein–Zernike asymptotics in all directions for the ordered three-dimensional Ising model | [PDF](Mathematics/Ising/32-Ornstein-Zernike-All-Directions.pdf) | [Record](https://doi.org/10.5281/zenodo.25618790) |
 ### Random Isotope and related papers
 
 [Early proof of rank–coverage equality for the additive 3-net](Mathematics/Random-Isotope/Cayley-Hitting-Time.md) · September 26, 2026
