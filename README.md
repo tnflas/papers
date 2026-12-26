@@ -43,6 +43,12 @@ PDFs marked “Local revision” include changes made after the linked Zenodo de
 | Planar Tests for Near-Critical Ising Interfaces and the Cost of Phase Switching | [PDF](Mathematics/Ising/30-Planar-Tests-Near-Critical-Interfaces.pdf) | [Record](https://doi.org/10.5281/zenodo.25604760) |
 | Local observations and the low-energy spectrum of the ordered three-dimensional Ising model | [PDF](Mathematics/Ising/31-Local-Observations-Low-Energy-Spectrum.pdf) | [Record](https://doi.org/10.5281/zenodo.25618769) |
 | Ornstein–Zernike asymptotics in all directions for the ordered three-dimensional Ising model | [PDF](Mathematics/Ising/32-Ornstein-Zernike-All-Directions.pdf) | [Record](https://doi.org/10.5281/zenodo.25618790) |
+| The energy cost of rare events in the ordered three-dimensional Ising model | [PDF](Mathematics/Ising/33-Rare-Events-Energy-Cost.pdf) | [Record](https://doi.org/10.5281/zenodo.25645084) |
+| Two-particle scattering in the ordered three-dimensional Ising model | [PDF](Mathematics/Ising/34-Ordered-Ising-Two-Particle-Scattering.pdf) | [Record](https://doi.org/10.5281/zenodo.25645086) |
+| Positive curvature of the mass at zero field in the high-temperature three-dimensional Ising scaling limit | [PDF](Mathematics/Ising/35-High-Temperature-Ising-Mass-Curvature.pdf) | [Record](https://doi.org/10.5281/zenodo.25645261) |
+| Connectivity of finitely many vertices in the critical three-dimensional FK–Ising model | [PDF](Mathematics/Ising/36-Critical-FK-Ising-Connectivity.pdf) | [Record](https://doi.org/10.5281/zenodo.25645280) |
+| Screening Energies and Forward Scattering in the Three-Dimensional Ising Scaling Limit | [PDF](Mathematics/Ising/37-Ising-Screening-Energies-Forward-Scattering.pdf) | [Record](https://doi.org/10.5281/zenodo.25645392) |
+| Nucleation Barriers and Changes of Shape in the Near-Critical Three-Dimensional Ising Model | [PDF](Mathematics/Ising/38-Nucleation-Barriers-Shape-Changes.pdf) | [Record](https://doi.org/10.5281/zenodo.25645411) |
 ### Random Isotope and related papers
 
 [Early proof of rank–coverage equality for the additive 3-net](Mathematics/Random-Isotope/Cayley-Hitting-Time.md) · September 26, 2026
