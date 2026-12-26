@@ -55,6 +55,7 @@
 | A matching field scale for the Kertész line in the three-dimensional Ising model | [PDF](Mathematics/Ising/42-Kertesz-Line-Matching-Scale.pdf) | [Record](https://doi.org/10.5281/zenodo.25649165) |
 | Gaps in the Lee-Yang measure of a periodic ferromagnet | [PDF](Mathematics/Ising/43-Lee-Yang-Gaps.pdf) | [Record](https://doi.org/10.5281/zenodo.25649197) |
 | The scaled Lee-Yang edge in the disordered three-dimensional Ising model | [PDF](Mathematics/Ising/44-Scaled-Lee-Yang-Edge.pdf) | [Record](https://doi.org/10.5281/zenodo.25649205) |
+| Two-particle scattering on the magnetic axis and above the Curie point in the three-dimensional Ising model | [PDF](Mathematics/Ising/45-Magnetic-Axis-and-Disordered-Scattering.pdf) | — |
 
 ### Random Isotope and related papers
 
