@@ -58,7 +58,8 @@
 | Two-particle scattering on the magnetic axis and above the Curie point in the three-dimensional Ising model | [PDF](Mathematics/Ising/45-Magnetic-Axis-and-Disordered-Scattering.pdf) | [Record](https://doi.org/10.5281/zenodo.25650531) |
 | A superquadratic time scale for magnetization in the critical three-dimensional Ising model | [PDF](Mathematics/Ising/46-Critical-Ising-Magnetization.pdf) | [Record](https://doi.org/10.5281/zenodo.25650533) |
 | Droplet condensation in the three-dimensional Ising plus phase | [PDF](Mathematics/Ising/47-Ising-Droplet-Condensation.pdf) | [Record](https://doi.org/10.5281/zenodo.25650536) |
-
+| Weak-field relaxation in the three-dimensional Ising model | [PDF](Mathematics/Ising/48-Weak-Field-Relaxation.pdf) | [Record](https://doi.org/10.5281/zenodo.25651325) |
+| Connectivity fluctuations and edge parity in the Ising double random current | [PDF](Mathematics/Ising/49-Double-Random-Current-Connectivity-Fluctuations.pdf) | [Record](https://doi.org/10.5281/zenodo.25651779) |
 ### Random Isotope and related papers
 
 [Early proof of rank–coverage equality for the additive 3-net](Mathematics/Random-Isotope/Cayley-Hitting-Time.md) · September 26, 2026
