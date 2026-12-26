@@ -56,6 +56,8 @@
 | Gaps in the Lee-Yang measure of a periodic ferromagnet | [PDF](Mathematics/Ising/43-Lee-Yang-Gaps.pdf) | [Record](https://doi.org/10.5281/zenodo.25649197) |
 | The scaled Lee-Yang edge in the disordered three-dimensional Ising model | [PDF](Mathematics/Ising/44-Scaled-Lee-Yang-Edge.pdf) | [Record](https://doi.org/10.5281/zenodo.25649205) |
 | Two-particle scattering on the magnetic axis and above the Curie point in the three-dimensional Ising model | [PDF](Mathematics/Ising/45-Magnetic-Axis-and-Disordered-Scattering.pdf) | — |
+| A superquadratic time scale for magnetization in the critical three-dimensional Ising model | [PDF](Mathematics/Ising/46-Critical-Ising-Magnetization.pdf) | — |
+| Droplet condensation in the three-dimensional Ising plus phase | [PDF](Mathematics/Ising/47-Ising-Droplet-Condensation.pdf) | — |
 
 ### Random Isotope and related papers
 
