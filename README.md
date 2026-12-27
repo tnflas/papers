@@ -60,6 +60,19 @@
 | Droplet condensation in the three-dimensional Ising plus phase | [PDF](Mathematics/Ising/47-Ising-Droplet-Condensation.pdf) | [Record](https://doi.org/10.5281/zenodo.25650536) |
 | Weak-field relaxation in the three-dimensional Ising model | [PDF](Mathematics/Ising/48-Weak-Field-Relaxation.pdf) | [Record](https://doi.org/10.5281/zenodo.25651325) |
 | Connectivity fluctuations and edge parity in the Ising double random current | [PDF](Mathematics/Ising/49-Double-Random-Current-Connectivity-Fluctuations.pdf) | [Record](https://doi.org/10.5281/zenodo.25651779) |
+| A perimeter law for critical Wilson loops in the three-dimensional Ising gauge model | [PDF](Mathematics/Ising/50-Critical-Wilson-Loop-Perimeter-Law.pdf) | [Record](https://doi.org/10.5281/zenodo.25655212) |
+| The critical shift of two unequal Ising layers in the crossover window | [PDF](Mathematics/Ising/51-Unequal-Ising-Layer-Crossover.pdf) | [Record](https://doi.org/10.5281/zenodo.25655930) |
+| Nucleation barriers and exponential waiting times in the three-dimensional Ising torus at fixed temperature | [PDF · v3](Mathematics/Ising/52-Finite-Volume-Nucleation.pdf) | [v3](https://doi.org/10.5281/zenodo.25657634) · [v2](https://doi.org/10.5281/zenodo.25656001) · [v1](https://doi.org/10.5281/zenodo.25655645) |
+| A uniform critical shift for two unequal Ising layers and its large-ratio amplitude | [PDF](Mathematics/Ising/53-Uniform-Ising-Shift.pdf) | [Record](https://doi.org/10.5281/zenodo.25657775) |
+| Corner corrections for Wilson loops in the three-dimensional cyclic Potts gauge model | [PDF](Mathematics/Ising/54-Wilson-Corners-Potts-Gauge.pdf) | [Record](https://doi.org/10.5281/zenodo.25661464) |
+| A sign change of the Casimir force in three-dimensional Ising films with opposing surface fields | [PDF](Mathematics/Ising/55-Ising-Surface-Field-Casimir-Sign.pdf) | [Record](https://doi.org/10.5281/zenodo.25662407) |
+| Certifying the Ising nucleation curve from pure-phase fluctuations | [PDF](Mathematics/Ising/56-Ising-Nucleation-Curve.pdf) | [Record](https://doi.org/10.5281/zenodo.25663373) |
+| Directional asymptotics and factorization of even correlations in the three-dimensional Ising model | [PDF](Mathematics/Ising/57-Ising-Even-Correlation-Factorization.pdf) | [Record](https://doi.org/10.5281/zenodo.25664164) |
+| The critical crossover function for two unequal Ising layers | [PDF](Mathematics/Ising/58-Ising-Layer-Crossover-Function.pdf) | [Record](https://doi.org/10.5281/zenodo.25672868) |
+| Nucleation attempts and local passage times on the three-dimensional Ising torus | [PDF](Mathematics/Ising/59-Ising-Nucleation-Attempts.pdf) | [Record](https://doi.org/10.5281/zenodo.25672890) |
+| A critical amplitude for weakly coupled Ising planes | [PDF](Mathematics/Ising/60-Weakly-Coupled-Ising-Planes.pdf) | [Record](https://doi.org/10.5281/zenodo.25672896) |
+| The critical Glauber exponent in three dimensions under static hypotheses | [PDF](Mathematics/Ising/61-Critical-Glauber-Exponent.pdf) | [Record](https://doi.org/10.5281/zenodo.25673042) |
+
 ### Random Isotope and related papers
 
 [Early proof of rank–coverage equality for the additive 3-net](Mathematics/Random-Isotope/Cayley-Hitting-Time.md) · September 26, 2026
