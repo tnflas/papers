@@ -73,6 +73,28 @@
 | A critical amplitude for weakly coupled Ising planes | [PDF](Mathematics/Ising/60-Weakly-Coupled-Ising-Planes.pdf) | [Record](https://doi.org/10.5281/zenodo.25672896) |
 | The critical Glauber exponent in three dimensions under static hypotheses | [PDF](Mathematics/Ising/61-Critical-Glauber-Exponent.pdf) | [Record](https://doi.org/10.5281/zenodo.25673042) |
 
+| Critical fields of the three-dimensional Ising model with fixed sparse bond changes | [PDF](Mathematics/Ising/62-Critical-Fields-Sparse-Bond-Changes.pdf) | [Record](https://doi.org/10.5281/zenodo.25674155) |
+| Two-Sided Bounds on the Critical-Coupling Shift in a Deep Double-Well Model | [PDF](Mathematics/Ising/63-Double-Well-Critical-Coupling-Shift.pdf) | [Record](https://doi.org/10.5281/zenodo.25675339) |
+| Thermal Windows and Directional Masses in Perturbed Ising Models | [PDF](Mathematics/Ising/64-Thermal-Windows-Directional-Masses.pdf) | [Record](https://doi.org/10.5281/zenodo.25675418) |
+| Marginal Flows and Magnetic Scaling in Compensated Spin Models | [PDF](Mathematics/Ising/65-Marginal-Flows-Magnetic-Scaling.pdf) | [Record](https://doi.org/10.5281/zenodo.25675566) |
+| Annular heat response and engineered critical exponents in the three-dimensional Ising model | [PDF](Mathematics/Ising/66-Annular-Heat-Response-Critical-Exponents.pdf) | [Record](https://doi.org/10.5281/zenodo.25675568) |
+| Finite-Box Comparisons and Regularity Criteria for the Ising Critical Surface | [PDF](Mathematics/Ising/67-Ising-Critical-Surface-Comparisons.pdf) | [Record](https://doi.org/10.5281/zenodo.25675755) |
+| Critical Graphs and Ferromagnetic Realizations in Three Dimensions | [PDF](Mathematics/Ising/68-Critical-Ising-Graphs-Ferromagnetic-Realizations.pdf) | [Record](https://doi.org/10.5281/zenodo.25675776) |
+| Pointwise Ising Bounds from Smooth Limits and Local Row Comparison | [PDF](Mathematics/Ising/69-Pointwise-Ising-Bounds-Local-Row-Comparison.pdf) | [Record](https://doi.org/10.5281/zenodo.25676773) |
+| Dilute Bond Perturbations and Ordered States of the Three-Dimensional Ising Model | [PDF](Mathematics/Ising/70-Dilute-Bond-Perturbations-Ordered-States.pdf) | [Record](https://doi.org/10.5281/zenodo.25676956) |
+| Positive Curvature and Strict Field Monotonicity of the Lightest Mass in Three-Dimensional Quartic Field Theory | [PDF](Mathematics/Ising/71-Quartic-Field-Lightest-Mass-Curvature.pdf) | [Record](https://doi.org/10.5281/zenodo.25677685) |
+| Thermal response, slab shifts and free-box susceptibility in Ising models | [PDF](Mathematics/Ising/72-Thermal-Response-Slab-Shifts-Susceptibility.pdf) | [Record](https://doi.org/10.5281/zenodo.25677955) |
+| A Quenched Correlation Profile and Two Length Exponents for Dilute Three-Dimensional Ising Magnets | [PDF](Mathematics/Ising/73-Quenched-Correlation-Profile-Length-Exponents.pdf) | [Record](https://doi.org/10.5281/zenodo.25677975) |
+| Three Internally Disjoint Paths and High-Temperature Inverse Correlations | [PDF](Mathematics/Ising/74-Three-Paths-High-Temperature-Inverse-Correlations.pdf) | [Record](https://doi.org/10.5281/zenodo.25684852) |
+| Quantitative Inverse-Correlation Bounds for Ising Models with a Three-Vertex Cover | [PDF](Mathematics/Ising/75-Quantitative-Inverse-Correlation-Three-Vertex-Cover.pdf) | [Record](https://doi.org/10.5281/zenodo.25685214) |
+| Residual Correlations of Spin Triples on Ising Graphs of Treewidth at Most Three | [PDF](Mathematics/Ising/76-Residual-Spin-Triple-Correlations.pdf) | [Record](https://doi.org/10.5281/zenodo.25685501) |
+| Conditional differentiability of an anisotropic critical surface and comparison of thermal widths | [PDF](Mathematics/Ising/77-Anisotropic-Critical-Surface-Differentiability.pdf) | [Record](https://doi.org/10.5281/zenodo.25685702) |
+| Ising magnetization under bond weakening below surface order | [PDF](Mathematics/Ising/78-Ising-Magnetization-Bond-Weakening.pdf) | [Record](https://doi.org/10.5281/zenodo.25685734) |
+| Edgewise monotonicity of the Ising heat-bath gap on trees and at high temperature | [PDF](Mathematics/Ising/79-Ising-Heat-Bath-Gap-Edgewise-Monotonicity.pdf) | [Record](https://doi.org/10.5281/zenodo.25685828) |
+| Inverse Ising Correlations Across a Triangular Separator | [PDF](Mathematics/Ising/80-Ising-Correlations-Triangular-Separator.pdf) | [Record](https://doi.org/10.5281/zenodo.25685980) |
+| Mixing and relaxation for the critical three-dimensional Ising model under static and scan estimates | [PDF](Mathematics/Ising/81-Critical-Ising-Mixing-Relaxation.pdf) | [Record](https://doi.org/10.5281/zenodo.25686207) |
+| Transverse energy, local fields and antisymmetric fluctuations in weakly coupled Ising planes | [PDF](Mathematics/Ising/82-Weakly-Coupled-Ising-Planes-Transverse-Energy.pdf) | [Record](https://doi.org/10.5281/zenodo.25686344) |
+
 ### Random Isotope and related papers
 
 [Early proof of rank–coverage equality for the additive 3-net](Mathematics/Random-Isotope/Cayley-Hitting-Time.md) · September 26, 2026
