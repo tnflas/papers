@@ -94,6 +94,24 @@
 | Inverse Ising Correlations Across a Triangular Separator | [PDF](Mathematics/Ising/80-Ising-Correlations-Triangular-Separator.pdf) | [Record](https://doi.org/10.5281/zenodo.25685980) |
 | Mixing and relaxation for the critical three-dimensional Ising model under static and scan estimates | [PDF](Mathematics/Ising/81-Critical-Ising-Mixing-Relaxation.pdf) | [Record](https://doi.org/10.5281/zenodo.25686207) |
 | Transverse energy, local fields and antisymmetric fluctuations in weakly coupled Ising planes | [PDF](Mathematics/Ising/82-Weakly-Coupled-Ising-Planes-Transverse-Energy.pdf) | [Record](https://doi.org/10.5281/zenodo.25686344) |
+| Propagation and the longitudinal mass in weakly coupled Ising planes | [PDF](Mathematics/Ising/83-Ising-Propagation-Longitudinal-Mass.pdf) | [Record](https://doi.org/10.5281/zenodo.25690509) |
+| Strict infrared bounds for the layered three-dimensional Ising model | [PDF](Mathematics/Ising/84-Strict-Infrared-Bounds-Layered-Ising.pdf) | [Record](https://doi.org/10.5281/zenodo.25703839) |
+| Correlation norms and the magnetic equation of state in ferromagnetic Ising models | [PDF](Mathematics/Ising/85-Correlation-Norms-Magnetic-Equation-of-State.pdf) | [Record](https://doi.org/10.5281/zenodo.25704431) |
+| Rectangular comparisons and homogeneous limits under a visit inequality | [PDF](Mathematics/Ising/86-Rectangular-Comparisons-Visit-Inequality.pdf) | [Record](https://doi.org/10.5281/zenodo.25704517) |
+| Transverse rigidity of limiting Ising correlations | [PDF](Mathematics/Ising/87-Transverse-Rigidity-Limiting-Ising-Correlations.pdf) | [Record](https://doi.org/10.5281/zenodo.25704523) |
+| Quenched white noise limits for products of independent Ising spins | [PDF](Mathematics/Ising/88-Quenched-White-Noise-Independent-Ising-Products.pdf) | [Record](https://doi.org/10.5281/zenodo.25704778) |
+| Infrared decay and bulk fluctuations under sparse perturbations of Ising bonds | [PDF](Mathematics/Ising/89-Sparse-Ising-Infrared-Bulk-Fluctuations.pdf) | [Record](https://doi.org/10.5281/zenodo.25705214) |
+| Uniform nondegeneracy of the renormalized four-point coupling in layered Ising models | [PDF](Mathematics/Ising/90-Layered-Ising-Renormalized-Four-Point-Coupling.pdf) | [Record](https://doi.org/10.5281/zenodo.25705241) |
+| Surface criticality in the three-dimensional Ising model at small bulk coupling | [PDF](Mathematics/Ising/91-Surface-Criticality-Small-Bulk-Coupling.pdf) | [Record](https://doi.org/10.5281/zenodo.25705322) |
+| Local fields and the Lee–Yang edge of layered Ising models | [PDF](Mathematics/Ising/92-Layered-Ising-Lee-Yang-Edge.pdf) | [Record](https://doi.org/10.5281/zenodo.25706027) |
+| Ising surface transitions with a variable contact to a disordered bulk | [PDF](Mathematics/Ising/93-Ising-Surface-Transitions-Disordered-Bulk-Contact.pdf) | [Record](https://doi.org/10.5281/zenodo.25706122) |
+| Thermal amplitudes and the mass norm at an Ising surface transition | [PDF](Mathematics/Ising/94-Ising-Thermal-Amplitudes-Mass-Norm-Surface.pdf) | [Record](https://doi.org/10.5281/zenodo.25706393) |
+| Uniform Ornstein–Zernike asymptotics for the layered three-dimensional Ising model | [PDF](Mathematics/Ising/95-Layered-Ising-Uniform-Ornstein-Zernike.pdf) | [Record](https://doi.org/10.5281/zenodo.25706736) |
+| Pressure and large deviations of the critical three-dimensional Ising overlap field | [PDF](Mathematics/Ising/96-Critical-Ising-Overlap-Pressure.pdf) | [Record](https://doi.org/10.5281/zenodo.25706954) |
+| Dirichlet mass shifts for free Ising films and tubes | [PDF](Mathematics/Ising/97-Ising-Dirichlet-Mass-Shifts-Films-Tubes.pdf) | [Record](https://doi.org/10.5281/zenodo.25707196) |
+| Winding currents and pressure in periodic Ising films | [PDF](Mathematics/Ising/98-Winding-Currents-Periodic-Ising-Films.pdf) | [Record](https://doi.org/10.5281/zenodo.25707452) |
+| A Brownian bridge coupling for the full source component of two Ising currents | [PDF](Mathematics/Ising/99-Brownian-Bridge-Ising-Currents.pdf) | [Record](https://doi.org/10.5281/zenodo.25707665) |
+| An explicit lower bound for the anomalous dimension of the three-dimensional Ising spin | [PDF](Mathematics/Ising/100-Explicit-Ising-Anomalous-Dimension-Lower-Bound.pdf) | [Record](https://doi.org/10.5281/zenodo.25708288) |
 
 ### Random Isotope and related papers
 
