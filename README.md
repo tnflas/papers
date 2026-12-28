@@ -58,7 +58,7 @@
 | Two-particle scattering on the magnetic axis and above the Curie point in the three-dimensional Ising model | [PDF](Mathematics/Ising/45-Magnetic-Axis-and-Disordered-Scattering.pdf) | [Record](https://doi.org/10.5281/zenodo.25650531) |
 | A superquadratic time scale for magnetization in the critical three-dimensional Ising model | [PDF](Mathematics/Ising/46-Critical-Ising-Magnetization.pdf) | [Record](https://doi.org/10.5281/zenodo.25650533) |
 | Droplet condensation in the three-dimensional Ising plus phase | [PDF](Mathematics/Ising/47-Ising-Droplet-Condensation.pdf) | [Record](https://doi.org/10.5281/zenodo.25650536) |
-| Weak-field relaxation in the three-dimensional Ising model | [PDF](Mathematics/Ising/48-Weak-Field-Relaxation.pdf) | [Record](https://doi.org/10.5281/zenodo.25651325) |
+| Weak-field relaxation in the three-dimensional Ising model | [PDF](Mathematics/Ising/48-Weak-Field-Relaxation.pdf) | [v2](https://doi.org/10.5281/zenodo.25721165) · [v1](https://doi.org/10.5281/zenodo.25651325) |
 | Connectivity fluctuations and edge parity in the Ising double random current | [PDF](Mathematics/Ising/49-Double-Random-Current-Connectivity-Fluctuations.pdf) | [Record](https://doi.org/10.5281/zenodo.25651779) |
 | A perimeter law for critical Wilson loops in the three-dimensional Ising gauge model | [PDF](Mathematics/Ising/50-Critical-Wilson-Loop-Perimeter-Law.pdf) | [Record](https://doi.org/10.5281/zenodo.25655212) |
 | The critical shift of two unequal Ising layers in the crossover window | [PDF](Mathematics/Ising/51-Unequal-Ising-Layer-Crossover.pdf) | [Record](https://doi.org/10.5281/zenodo.25655930) |
@@ -76,7 +76,7 @@
 | Critical fields of the three-dimensional Ising model with fixed sparse bond changes | [PDF](Mathematics/Ising/62-Critical-Fields-Sparse-Bond-Changes.pdf) | [Record](https://doi.org/10.5281/zenodo.25674155) |
 | Two-Sided Bounds on the Critical-Coupling Shift in a Deep Double-Well Model | [PDF](Mathematics/Ising/63-Double-Well-Critical-Coupling-Shift.pdf) | [Record](https://doi.org/10.5281/zenodo.25675339) |
 | Thermal Windows and Directional Masses in Perturbed Ising Models | [PDF](Mathematics/Ising/64-Thermal-Windows-Directional-Masses.pdf) | [Record](https://doi.org/10.5281/zenodo.25675418) |
-| Marginal Flows and Magnetic Scaling in Compensated Spin Models | [PDF](Mathematics/Ising/65-Marginal-Flows-Magnetic-Scaling.pdf) | [Record](https://doi.org/10.5281/zenodo.25675566) |
+| Marginal Flows and Magnetic Scaling in Compensated Spin Models | [PDF](Mathematics/Ising/65-Marginal-Flows-Magnetic-Scaling.pdf) | [v2](https://doi.org/10.5281/zenodo.25721166) · [v1](https://doi.org/10.5281/zenodo.25675566) |
 | Annular heat response and engineered critical exponents in the three-dimensional Ising model | [PDF](Mathematics/Ising/66-Annular-Heat-Response-Critical-Exponents.pdf) | [Record](https://doi.org/10.5281/zenodo.25675568) |
 | Finite-Box Comparisons and Regularity Criteria for the Ising Critical Surface | [PDF](Mathematics/Ising/67-Ising-Critical-Surface-Comparisons.pdf) | [Record](https://doi.org/10.5281/zenodo.25675755) |
 | Critical Graphs and Ferromagnetic Realizations in Three Dimensions | [PDF](Mathematics/Ising/68-Critical-Ising-Graphs-Ferromagnetic-Realizations.pdf) | [Record](https://doi.org/10.5281/zenodo.25675776) |
@@ -112,6 +112,23 @@
 | Winding currents and pressure in periodic Ising films | [PDF](Mathematics/Ising/98-Winding-Currents-Periodic-Ising-Films.pdf) | [Record](https://doi.org/10.5281/zenodo.25707452) |
 | A Brownian bridge coupling for the full source component of two Ising currents | [PDF](Mathematics/Ising/99-Brownian-Bridge-Ising-Currents.pdf) | [Record](https://doi.org/10.5281/zenodo.25707665) |
 | An explicit lower bound for the anomalous dimension of the three-dimensional Ising spin | [PDF](Mathematics/Ising/100-Explicit-Ising-Anomalous-Dimension-Lower-Bound.pdf) | [Record](https://doi.org/10.5281/zenodo.25708288) |
+| Free walls and Lee–Yang zeros in the critical temperature window of the three-dimensional Ising model | [PDF](Mathematics/Ising/101-Free-Walls-Lee-Yang-Zeros.pdf) | [Record](https://doi.org/10.5281/zenodo.25709223) |
+| Rectangular bubble bounds and strict infrared decay for three-dimensional Ising models with diagonal interactions | [PDF](Mathematics/Ising/102-Rectangular-Bubble-Bounds-Diagonal-Ising.pdf) | [Record](https://doi.org/10.5281/zenodo.25710790) |
+| Magnetic crossover at an Ising surface transition | [PDF](Mathematics/Ising/103-Magnetic-Crossover-Ising-Surface.pdf) | [Record](https://doi.org/10.5281/zenodo.25711057) |
+| Quantitative rotations of lattice spectra and mass bodies from two families of mirrors | [PDF](Mathematics/Ising/104-Quantitative-Rotations-Lattice-Spectra.pdf) | [Record](https://doi.org/10.5281/zenodo.25711174) |
+| Lattice Ornstein–Zernike amplitudes and geometric film ratios in the three-dimensional Ising model | [PDF](Mathematics/Ising/105-Ising-Lattice-OZ-Amplitudes-Film-Ratios.pdf) | [Record](https://doi.org/10.5281/zenodo.25711231) |
+| Ordered-side heat response at an Ising surface transition | [PDF](Mathematics/Ising/106-Ordered-Side-Heat-Response.pdf) | [Record](https://doi.org/10.5281/zenodo.25711509) |
+| Adsorption and surface Ornstein–Zernike asymptotics in the three-dimensional half-space Ising model | [PDF](Mathematics/Ising/107-Adsorption-Surface-OZ-Asymptotics.pdf) | [Record](https://doi.org/10.5281/zenodo.25711608) |
+| A joint near-critical and large-period asymptotic for the pressure of an Ising film | [PDF](Mathematics/Ising/108-Joint-Near-Critical-Large-Period-Film.pdf) | [Record](https://doi.org/10.5281/zenodo.25712104) |
+| A power bound for the mass body of the cubic Ising model in all directions | [PDF](Mathematics/Ising/109-Power-Bound-Mass-Body.pdf) | [Record](https://doi.org/10.5281/zenodo.25712255) |
+| Magnetic response and Lee–Yang zero counts at the layered Ising transition | [PDF](Mathematics/Ising/110-Magnetic-Response-Lee-Yang-Zero-Counts.pdf) | [Record](https://doi.org/10.5281/zenodo.25713837) |
+| Correlation inequalities in an imaginary field and the Lee–Yang edge | [PDF](Mathematics/Ising/111-Imaginary-Field-Correlation-Inequalities-Lee-Yang-Edge.pdf) | [Record](https://doi.org/10.5281/zenodo.25713839) |
+| Large clusters in the near-critical three-dimensional FK–Ising model | [PDF](Mathematics/Ising/112-Large-Clusters-Near-Critical-FK-Ising.pdf) | [Record](https://doi.org/10.5281/zenodo.25713845) |
+| The Lee–Yang measure in the crossover from planes to stacks | [PDF](Mathematics/Ising/113-Lee-Yang-Measure-Planes-to-Stacks.pdf) | [Record](https://doi.org/10.5281/zenodo.25713909) |
+| Some Advances in the Three-Dimensional Ising Model | [Monograph](Mathematics/Ising/114-Ising-Monograph.pdf) · [Guide](Mathematics/Ising/114-Ising-Guide.pdf) · [Atlas](Mathematics/Ising/114-Ising-Atlas.pdf) · [Complete](Mathematics/Ising/114-Ising-Complete.pdf) | [Record](https://doi.org/10.5281/zenodo.25721502) |
+| Heavy-tailed clocks, localized modes and mixing in critical Ising dynamics | [PDF](Mathematics/Ising/115-Heavy-Tailed-Clocks-Ising-Dynamics.pdf) | [Record](https://doi.org/10.5281/zenodo.25721746) |
+| A quantitative lower bound for critical Ising relaxation from static estimates | [PDF](Mathematics/Ising/116-Quantitative-Lower-Bound-Critical-Ising-Relaxation.pdf) | [Record](https://doi.org/10.5281/zenodo.25722049) |
+| Poisson extremes of large clusters in the near-critical three-dimensional FK–Ising model | [PDF](Mathematics/Ising/117-Poisson-Extremes-Near-Critical-FK-Ising.pdf) | [Record](https://doi.org/10.5281/zenodo.25722210) |
 
 ### Random Isotope and related papers
 
