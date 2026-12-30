@@ -2,6 +2,12 @@
 
 [Ising model](#ising-model) · [Random Isotope and related papers](#random-isotope-and-related-papers) · [Stanley](#stanley) · [Machine learning](Machine-Learning/)
 
+## [Selected research collections](Collections/)
+
+<a href="Collections/Ising-v1.pdf"><img src="Collections/Ising-v1-cover.png" width="19%" alt="The Ising Model"></a><a href="Collections/Spin-Glasses-v1.pdf"><img src="Collections/Spin-Glasses-v1-cover.png" width="19%" alt="Spin Glasses"></a><a href="Collections/Computational-Complexity-v1.pdf"><img src="Collections/Computational-Complexity-v1-cover.png" width="19%" alt="Computational Complexity"></a><a href="Collections/Random-Discrete-Structures-v1.pdf"><img src="Collections/Random-Discrete-Structures-v1-cover.png" width="19%" alt="Random Discrete Structures"></a><a href="Collections/Stanley-v1.pdf"><img src="Collections/Stanley-v1-cover.png" width="19%" alt="Stanley’s Tree Conjecture"></a>
+
+[PDFs, covers, LaTeX sources and publication links](Collections/)
+
 ## Mathematics
 
 “Local revision” links preserve manuscript versions that differ from the linked Zenodo deposits.
